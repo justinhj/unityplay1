@@ -9,7 +9,6 @@ public class PlayerInventory : MonoBehaviour
 
     void Awake()
     {
-        inventory = GetComponent<InventoryHelper>();
         if (inventory == null)
         {
             Debug.LogError("InventoryHelper component not found on the player!");
@@ -33,6 +32,5 @@ public class PlayerInventory : MonoBehaviour
             return;
         }
         inventory.Instance.Add(ammo);
-
     }
 }

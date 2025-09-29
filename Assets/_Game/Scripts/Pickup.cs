@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Piclkup : MonoBehaviour
+public class Pickup : MonoBehaviour
 {
     private PlayerInventory ih;
     void Awake()
