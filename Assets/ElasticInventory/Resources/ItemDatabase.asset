@@ -16,7 +16,6 @@ MonoBehaviour:
   _definitions:
   - {fileID: 11400000, guid: 2e20a89106e7b46b38a84beb0f3bcdbd, type: 2}
   - {fileID: 11400000, guid: 0c2393e39c72c43e9a776abdc6e2501e, type: 2}
-  - {fileID: 0}
   _categories:
   - Weapon
   - Ammo

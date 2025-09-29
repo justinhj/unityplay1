@@ -610,6 +610,7 @@ GameObject:
   - component: {fileID: 969131455}
   - component: {fileID: 969131456}
   - component: {fileID: 969131457}
+  - component: {fileID: 969131458}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -743,11 +744,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7352f2cbee3c2436684ce6d15282a678, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  inventory: {fileID: 0}
-  itemsToBuy:
-  - {fileID: 11400000, guid: 0c2393e39c72c43e9a776abdc6e2501e, type: 2}
-  - {fileID: 0}
-  ammo: {fileID: 0}
+  inventory: {fileID: 969131458}
+  ammo: {fileID: 11400000, guid: 2e20a89106e7b46b38a84beb0f3bcdbd, type: 2}
 --- !u!61 &969131456
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -806,6 +804,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 18290afc66dd34cb5bb9852da1a92c77, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Piclkup
+  player_inventory: {fileID: 969131455}
+--- !u!114 &969131458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 969131450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b350877d51674b3193e6c53afd7be4a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: com.fluid.elastic-inventory::CleverCrow.Fluid.ElasticInventory.InventoryHelper
+  _id: d5fbd4e9-4e2d-46a9-86fd-1a2bd0ce2a8a
+  _startingItems:
+  - _definition: {fileID: 11400000, guid: 0c2393e39c72c43e9a776abdc6e2501e, type: 2}
+    _quantity: 1
 --- !u!1 &988077937
 GameObject:
   m_ObjectHideFlags: 0
