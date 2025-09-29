@@ -13,17 +13,21 @@ public class player : MonoBehaviour
     private PlayerControls controls; 
     private Vector2 moveInput;
 
+    private SpriteRenderer spriteRenderer;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-        // Instantiate the generated controls class
         controls = new PlayerControls();
 
-        // 2. Subscribe to the 'performed' event of the Move action
         controls.Player.Move.performed += ctx => moveInput = ctx.ReadValue<Vector2>();
-        
-        // 3. Subscribe to the 'canceled' event to stop movement when keys are released
         controls.Player.Move.canceled += ctx => moveInput = Vector2.zero;
+
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        if (spriteRenderer == null)
+        {
+            Debug.LogError("SpriteRenderer component not found on the player!");
+        }
     }
 
     void OnEnable()
@@ -50,17 +54,23 @@ public class player : MonoBehaviour
         StartCoroutine(LogPositionRoutine());
 
          rb = GetComponent<Rigidbody2D>();
-        
-        // Ensure the Rigidbody2D is not null
-        if (rb == null)
-        {
-            Debug.LogError("Rigidbody2D component not found on the player!");
-        }
+         if (rb == null)
+         {
+             Debug.LogError("Rigidbody2D component not found on the player!");
+         }
     }
 
     // Update is called once per frame
     void Update()
     {
+        if(rb.linearVelocity.x < 0)
+        {
+            spriteRenderer.flipX = false;
+        }
+        else if(rb.linearVelocity.x > 0)
+        {
+            spriteRenderer.flipX = true;
+        }  
   
     }
     
