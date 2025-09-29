@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94f8453ee8e1a4b85b51e493a85c70b8, type: 3}
+  m_Name: Colt 1911
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  _id: 3eb6f501-dbc6-41c8-84d8-88efbf95dca7
+  _displayName: Colt 1911
+  _category: 0
+  _display_name: 
