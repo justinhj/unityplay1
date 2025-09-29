@@ -2,6 +2,12 @@ using UnityEngine;
 
 public class Piclkup : MonoBehaviour
 {
+    private PlayerInventory ih;
+    void Awake()
+    {
+        ih = GetComponent<PlayerInventory>();
+    }
+
      void OnCollisionEnter2D(Collision2D collision)
     {
         // 1. Check the Tag of the GameObject we collided with.
@@ -16,7 +22,11 @@ public class Piclkup : MonoBehaviour
             // Note: Use 'collision.collider.name' for the name of the specific collider hit.
             Debug.Log($"We hit the object named: {collision.gameObject.name}");
 
-            DestroyObject(collision.gameObject);
+            // TODO the actual item can be specified on the pickup object 
+            // but just hard code it here
+            ih.AddAmmo();
+
+            Object.Destroy(collision.gameObject);
 
             // Example: GetComponent<PlayerHealth>().TakeDamage(10);
         }
